@@ -1,0 +1,7 @@
+{
+  "name": "ATS Resume Tailor",
+  "description": "Tailor your resume to any job description with 100% ATS match using AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
